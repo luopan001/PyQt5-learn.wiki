@@ -1,0 +1,2 @@
+Welcome to the PyQt5-learn wiki!
+1、进入PyQt5-learn/test/dist目录中，在windows平台打开android_test.exe文件，可直接对安卓apk界面化操作。（1）获取设备信息（2）获取应用信息（3）安装/卸载应用（4）对应用进行压力测试
